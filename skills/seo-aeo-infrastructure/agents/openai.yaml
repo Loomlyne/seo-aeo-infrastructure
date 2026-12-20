@@ -1,0 +1,4 @@
+interface:
+  display_name: "SEO & AEO Infrastructure"
+  short_description: "Research a project and design its organic growth system"
+  default_prompt: "Use $seo-aeo-infrastructure to investigate this project, verify its search and analytics tools, and guide me through the remaining decisions one at a time."
