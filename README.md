@@ -58,9 +58,9 @@ The agent starts with your code, public pages and available data. It draws from 
 
 ## Example
 
-![Animated example of a software company tracing search clicks to qualified demos through its CRM](docs/images/walkthrough.gif)
+![An isometric scanner passes over a pricing page and reveals a break between the demo form and the sales record](docs/images/walkthrough.gif)
 
-Imagine a software company with a 90-day sales cycle. Search Console shows clicks to its pricing page, but the sales team cannot tell where demo requests came from.
+In this example, a software company has a 90-day sales cycle. Search Console shows clicks to the pricing page. The scanner illustrates what the agent discovers in the code and CRM records. The demo form drops the referral source, so the sales team cannot tell which visits led to qualified demos.
 
 **The decision** — Should the team wait for signed contracts or measure qualified demos first?
 
